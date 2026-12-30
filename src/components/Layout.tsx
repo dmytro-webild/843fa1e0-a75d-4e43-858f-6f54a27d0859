@@ -18,6 +18,10 @@ export default function Layout() {
               href: "#about"
             },
             {
+              name: "Recovery",
+              href: "#recovery"
+            },
+            {
               name: "Process",
               href: "#process"
             },
@@ -27,7 +31,7 @@ export default function Layout() {
             }
           ]}
           primaryButton={{
-            text: "Get an Offer",
+            text: "Get Started",
             href: "#contact-visit-columns"
           }}
           introDelay={1.7}
@@ -39,7 +43,7 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterLimeWordmark
-          description="Ready to sell your house on your terms? Call us today or send us a message through the form to request a fair cash offer."
+          description="Need a cash offer for a distressed property, or want help reclaiming unclaimed funds and tax sale or foreclosure overages? Reach out to our team."
           primaryButton={{
             text: "Send us a message",
             href: "#contact-visit-columns"
@@ -59,6 +63,10 @@ export default function Layout() {
                 {
                   text: "About us",
                   href: "#about"
+                },
+                {
+                  text: "Recovery",
+                  href: "#recovery"
                 },
                 {
                   text: "How it works",
@@ -92,6 +100,10 @@ export default function Layout() {
                 {
                   text: "Request an offer",
                   href: "#contact-visit-columns"
+                },
+                {
+                  text: "Ask about recovery",
+                  href: "#recovery"
                 }
               ]
             }

@@ -20,6 +20,8 @@ type ContactVisitColumnsProps = VisitDetails & {
   askTime?: boolean;
   nameLabel?: string;
   emailLabel?: string;
+  serviceLabel?: string;
+  serviceOptions?: string[];
   dayLabel?: string;
   timeLabel?: string;
   messageLabel?: string;
@@ -59,6 +61,8 @@ const ContactVisitColumns = ({
   askTime = false,
   nameLabel = "Name",
   emailLabel = "Email",
+  serviceLabel = "How can we help?",
+  serviceOptions = [],
   dayLabel = "Day",
   timeLabel = "Time",
   messageLabel = "Message",
@@ -155,6 +159,18 @@ const ContactVisitColumns = ({
                     <label htmlFor={`${uid}-email`} className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">{emailLabel}</label>
                     <input id={`${uid}-email`} name="email" type="email" required autoComplete="email" className="min-h-11 w-full min-w-0 border-b border-foreground/30 bg-transparent py-2 text-[length:var(--text-body)] outline-none transition-colors focus:border-foreground" />
                   </div>
+                  {serviceOptions.length > 0 && (
+                    <div className="flex min-w-0 flex-col gap-1.5 sm:col-span-2">
+                      <label htmlFor={`${uid}-service`} className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">{serviceLabel}</label>
+                      <select id={`${uid}-service`} name="service" defaultValue={serviceOptions[0]} className="min-h-11 w-full min-w-0 rounded-none border-b border-foreground/30 bg-transparent py-2 text-[length:var(--text-body)] outline-none transition-colors focus:border-foreground">
+                        {serviceOptions.map((option) => (
+                          <option key={option} value={option} className="bg-background text-foreground">
+                            {option}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+                  )}
                   {askTime && (
                     <>
                       <div className="flex min-w-0 flex-col gap-1.5">

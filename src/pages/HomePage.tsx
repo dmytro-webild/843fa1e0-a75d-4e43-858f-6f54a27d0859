@@ -2,6 +2,7 @@ import { lazy } from "react";
 import HeroColumnGridModel from "@/components/sections/hero/HeroColumnGridModel";
 import FeaturesModelFlightHydra from "@/components/sections/features/FeaturesModelFlightHydra";
 import AboutIntroStatement from "@/components/sections/about/AboutIntroStatement";
+import RecoveryDivisionSection from "@/components/sections/features/RecoveryDivisionSection";
 import ProcessDottedSteps from "@/components/sections/features/ProcessDottedSteps";
 import TestimonialDeepCoverflow from "@/components/sections/testimonial/TestimonialDeepCoverflow";
 import FaqGlyphRows from "@/components/sections/faq/FaqGlyphRows";
@@ -19,18 +20,18 @@ export default function HomePage() {
 
       <div id="hero" data-webild-section="HeroColumnGridModel" data-webild-section-id="HeroColumnGridModel-1" data-section="hero" data-scene>
         <HeroColumnGridModel
-          title="Sell your house as-is for cash"
-          description="We buy houses as-is for cash, including foreclosure, probate, or major repairs, closing on your schedule."
+          title="Cash offers & unclaimed funds recovery"
+          description="Nationwide Assets buys distressed houses as-is for cash, while our Recovery team helps clients reclaim tax sale overages, foreclosure overages, and unclaimed past accounts."
           primaryButton={{
-            text: "Request an offer",
+            text: "Get started",
             href: "#contact-visit-columns"
           }}
           imageSrc="https://img.b2bpic.net/free-photo/blue-paper-house-model-with-wooden-blocks-coins-white-wooden-backdrop_23-2148038648.jpg"
           imageAlt="house model with coins on table"
           introDelay={1.7}
           cellLabels={[
-            "Any Condition",
-            "Direct Buyer"
+            "Cash Offers",
+            "Asset Recovery"
           ]}
           media="model"
           modelNode={<Custom3d />}
@@ -39,7 +40,7 @@ export default function HomePage() {
 
       <div id="flight" data-webild-section="FeaturesModelFlightHydra" data-webild-section-id="FeaturesModelFlightHydra-1" data-section="flight">
         <FeaturesModelFlightHydra
-          ariaLabel="Situations we buy"
+          ariaLabel="How we help"
           items={[
             {
               side: "right",
@@ -61,6 +62,17 @@ export default function HomePage() {
                 rx: 10,
                 scale: 0.88
               }
+            },
+            {
+              side: "right",
+              label: "Funds recovery",
+              title: "Claim overages left behind.",
+              description: "We locate unclaimed funds from past accounts and surplus proceeds tied to tax sale and foreclosure overages.",
+              pose: {
+                ry: 45,
+                rx: 8,
+                scale: 0.88
+              }
             }
           ]}
         />
@@ -69,19 +81,33 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutIntroStatement" data-webild-section-id="AboutIntroStatement-1" data-section="about">
         <AboutIntroStatement
           label="About us"
-          title="Nationwide Assets & Recovery LLC delivers straightforward sales when timing matters, working directly with homeowners in pre-foreclosure, probate, or tough spots for a respectful, fast sale without agents, repairs, or delays."
+          title="Nationwide Assets & Recovery LLC runs two focused divisions: Nationwide Assets purchases distressed properties directly for cash, while our Recovery division helps clients recover unclaimed funds from past accounts, tax sale overages, and foreclosure overages."
           button={{
-            text: "Contact our team",
-            href: "#contact-visit-columns"
+            text: "Explore recovery",
+            href: "#recovery"
           }}
           imageSrc="https://img.b2bpic.net/free-photo/aerial-view-luxury-waterfront-homes-tennis-courts-gold-coast_1308-190426.jpg"
           imageAlt="Aerial View of Luxury Waterfront Homes and Tennis Courts in Gold Coast"
         />
       </div>
 
+      <div id="recovery" data-webild-section="RecoveryDivisionSection" data-webild-section-id="RecoveryDivisionSection-1" data-section="recovery">
+        <RecoveryDivisionSection
+          label="Recovery division"
+          title="Reclaim unclaimed funds & overages"
+          description="Many former homeowners and heirs never know money is still waiting for them. Our Recovery team researches past accounts, tax sale overages, and foreclosure overages and guides the claim from start to finish."
+          button={{
+            text: "Ask about recovery",
+            href: "#contact-visit-columns"
+          }}
+          imageSrc="https://img.b2bpic.net/free-photo/creative-flat-lay-workspace-with-white-laptop-retro-style-telephone-coffee-cup-blank-notebook-text_1428-203.jpg"
+          imageAlt="minimal architectural office desk financial documents"
+        />
+      </div>
+
       <div id="process" data-webild-section="ProcessDottedSteps" data-webild-section-id="ProcessDottedSteps-1" data-section="process">
         <ProcessDottedSteps
-          tag="How it works"
+          tag="How it works — Nationwide Assets"
           title="From first call to cash in hand"
           description="Our buying process removes the guesswork so you know where things stand at every step."
           items={[
@@ -181,8 +207,8 @@ export default function HomePage() {
       <div id="faq" data-webild-section="FaqGlyphRows" data-webild-section-id="FaqGlyphRows-1" data-section="faq">
         <FaqGlyphRows
           label="FAQ"
-          title="Before you ask for an offer"
-          description="Clear answers about how our direct cash buying process works."
+          title="Common questions"
+          description="Clear answers about our direct cash buying process and unclaimed funds recovery."
           button={{
             text: "Contact us",
             href: "#contact-visit-columns"
@@ -211,6 +237,18 @@ export default function HomePage() {
             {
               title: "What if I inherited a property or face foreclosure?",
               description: "We buy probate properties, inherited homes, and houses in pre-foreclosure or foreclosure. Send us the details through our contact form so we can review your situation and talk through your options."
+            },
+            {
+              title: "What are tax sale and foreclosure overages?",
+              description: "When a property is sold at a tax auction or foreclosure sale for more than what was owed in taxes, debt, and fees, the remaining surplus funds may be owed back to the former owner or their estate."
+            },
+            {
+              title: "What types of unclaimed funds do you help recover?",
+              description: "Our Recovery division primarily focuses on tax sale overages and foreclosure overages, along with unclaimed funds tied to past accounts that clients may not know exist."
+            },
+            {
+              title: "How do I check if I have unclaimed funds or overages?",
+              description: "Send us your name, relevant property address or past account context through our contact form. Our Recovery team will review your inquiry and follow up with next steps."
             }
           ]}
         />
@@ -219,17 +257,25 @@ export default function HomePage() {
       <div id="contact-visit-columns" data-webild-section="ContactVisitColumns" data-webild-section-id="ContactVisitColumns-1" data-section="contact-visit-columns">
         <ContactVisitColumns
           label="Contact us"
-          title="Tell us about your property"
+          title="Tell us how we can help"
+          description="Request a cash offer for a distressed property, or ask our Recovery team about unclaimed funds, tax sale overages, and foreclosure overages."
           openTitle="Direct contact"
           findLabel="Service area"
           callLabel="Call us"
           writeLabel="Email us"
           nameLabel="Your name"
           emailLabel="Email address"
+          serviceLabel="Inquiry type"
+          serviceOptions={[
+            "Cash offer for a distressed property",
+            "Tax sale or foreclosure overages",
+            "Unclaimed past accounts recovery",
+            "General question"
+          ]}
           dayLabel="Day"
           timeLabel="Time"
-          messageLabel="Your property and situation"
-          submitText="Request cash offer"
+          messageLabel="Property details or recovery inquiry"
+          submitText="Send inquiry"
           sentText="Thanks, we will be in touch."
           sendingText="Sending..."
           errorText="Message not sent. Try again."
