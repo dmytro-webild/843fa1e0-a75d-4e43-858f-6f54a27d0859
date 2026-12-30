@@ -100,8 +100,8 @@ export default function HomePage() {
             text: "Ask about recovery",
             href: "#contact-visit-columns"
           }}
-          imageSrc="photo://minimal architectural office desk financial documents folder calm daylight"
-          imageAlt="Organized financial and property records ready for review on a clean desk"
+          imageSrc="https://img.b2bpic.net/free-photo/creative-flat-lay-workspace-with-white-laptop-retro-style-telephone-coffee-cup-blank-notebook-text_1428-203.jpg"
+          imageAlt="minimal architectural office desk financial documents"
         />
       </div>
 
