@@ -111,8 +111,8 @@ const RecoveryDivisionSection = ({
   processLabel = "How recovery works",
   processTitle = "A clear path to recovering what is owed",
   steps = DEFAULT_STEPS,
-  imageSrc = "photo://minimal architectural office desk financial documents folder calm daylight",
-  imageAlt = "Organized financial and property records ready for review on a clean desk",
+  imageSrc = "https://img.b2bpic.net/free-photo/still-life-stacks-papers-documents_23-2151118343.jpg",
+  imageAlt = "folder with legal documents on desk",
   ariaLabel,
   className,
 }: RecoveryDivisionSectionProps) => {
